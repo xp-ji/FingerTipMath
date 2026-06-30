@@ -1,0 +1,9 @@
+# 指尖数学 — 最小依赖（打包用）
+# 适用于  Windows / Linux / macOS
+# 安装：pip install -r requirements.txt
+
+numpy>=1.24,<2.3
+opencv-python>=4.8
+onnxruntime>=1.16
+pygame>=2.5
+pyinstaller>=6.0
